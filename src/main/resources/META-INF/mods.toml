@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="tsurugi"
+version="1.0.0"
+displayName="Tsurugi"
+description='''
+Craft and pilot your own Tsurugi: threat-sensing core, powered katana slashes,
+hunger-powered armor with elytra-style flight and thruster boost.
+'''
+
+[[dependencies.tsurugi]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tsurugi]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

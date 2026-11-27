@@ -1,0 +1,23 @@
+{
+  "itemGroup.tsurugi": "Tsurugi",
+  "item.tsurugi.tsurugi_core": "Tsurugi Core",
+  "item.tsurugi.tsurugi_blade": "Type-00 Blade",
+  "item.tsurugi.tsurugi_helmet": "Tsurugi Helm",
+  "item.tsurugi.tsurugi_chestplate": "Tsurugi Thruster Frame",
+  "item.tsurugi.tsurugi_leggings": "Tsurugi Greaves",
+  "item.tsurugi.tsurugi_boots": "Tsurugi Sabatons",
+  "key.categories.tsurugi": "Tsurugi",
+  "key.tsurugi.boost": "Thruster Boost (hold)",
+  "key.tsurugi.toggle": "Board / Disengage Tsurugi",
+  "tooltip.tsurugi.core.1": "Keep it in your inventory: its sensors flag hostile,",
+  "tooltip.tsurugi.core.2": "aggressive and mining/griefing entities through walls.",
+  "tooltip.tsurugi.core.3": "Right-click (or press the toggle key) to board.",
+  "tooltip.tsurugi.blade.1": "Powered slash: a long cutting line that follows your swing.",
+  "tooltip.tsurugi.blade.2": "Powered by your hunger bar.",
+  "tooltip.tsurugi.suit": "Tsurugi armor - dissolves when you disengage.",
+  "msg.tsurugi.boarded": "Tsurugi online. Armor sealed.",
+  "msg.tsurugi.disengaged": "Tsurugi disengaged.",
+  "msg.tsurugi.no_core": "Tsurugi core lost - suit dissolved.",
+  "msg.tsurugi.low_power": "Power low - eat to restore output!",
+  "msg.tsurugi.scan": "Tsurugi sensors: %s"
+}
